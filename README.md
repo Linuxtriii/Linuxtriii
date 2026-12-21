@@ -1,40 +1,41 @@
-<!--<p align="left"><strong><samp>「</samp></strong></p> 
-<p align="right"><strong><samp>」</samp></strong></p> -->
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=linuxtriii"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=linuxtriii&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-device?username=linuxtriii&mode=dark&v=2026-11-11" width="100%" alt="Triparna 's code pet" />
+</picture></a>
 
-<img align="right" src="https://mir-s3-cdn-cf.behance.net/project_modules/disp/601014116770475.6068beff4640a.gif" alt="Animated GIF" width="225">
-<p>
-<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=16&pause=800&color=EE5396&center=true&vCenter=true&random=true&width=600&height=101&lines=A+girl+who+just+loves+learning;.°˖✧+Code+should+dazzle+as+much+as+it+delivers+✧˖°.;Passionate+about+learning+and+exploring+new+technologies.;Chasing+improvement,+one+skill+at+a+time" alt="Typing Animation">
-</p><br>
+<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
 
-<h1 align="center">Hi 👋, I'm Triparna Roy</h1>
-<h3 align="center">Bridging Design and Development</h3>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=linuxtriii&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=linuxtriii&mode=dark&v=2026-11-11" width="100%" alt="About Triparna : Frontend or full-stack engineer" />
+</picture>
 
-# 💫 About Me:
-🐍 Python learner | 🎨 UI/UX designer  
-⚡ Exploring GenAI & building cool stuff  
-🚀 From ideas → design → real projects  
-✨ Obsessed with creating things that matter  
+<a href="https://github.com/Linuxtriii/Social-battery-planner"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=linuxtriii&i=0&r=Social-battery-planner&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=linuxtriii&i=0&r=Social-battery-planner&mode=dark&v=2026-11-11" width="49%" alt="Social-battery-planner: A social energy-based recommendation app that suggests activities based on your current social battery." /></picture></a> <a href="https://github.com/Linuxtriii/Neurocam-ai"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=linuxtriii&i=1&r=Neurocam-ai&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=linuxtriii&i=1&r=Neurocam-ai&mode=dark&v=2026-11-11" width="49%" alt="Neurocam-ai: " /></picture></a>
+<a href="https://github.com/Linuxtriii/ProjectForge-AI"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=linuxtriii&i=2&r=ProjectForge-AI&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=linuxtriii&i=2&r=ProjectForge-AI&mode=dark&v=2026-11-11" width="49%" alt="ProjectForge-AI: " /></picture></a>
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=linuxtriii&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-stack?username=linuxtriii&mode=dark&v=2026-11-11" width="100%" alt="Languages: TypeScript, Python, JavaScript, CSS, HTML, Shell" />
+</picture>
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=linuxtriii&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-log?username=linuxtriii&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/diaryoftri_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/triparna-roy-a9a2b929b) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Florentina_78) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@Perksofbeingtri) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:roytriparna597@gmail.com) 
+<a href="https://github.com/linuxtriii">GitHub</a>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=plastic&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=plastic&logo=oracle&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![OpenStack](https://img.shields.io/badge/Openstack-%23f01742.svg?style=plastic&logo=openstack&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=plastic&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=plastic&logo=vite&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=plastic&logo=flask&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=plastic&logo=Adobe%20Lightroom&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=plastic&logo=.net&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=plastic&logo=adobe&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=plastic&logo=Meta&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=plastic&logo=express&logoColor=%2361DAFB)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Linuxtriii&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Linuxtriii&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Linuxtriii&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=linuxtriii">GitSkins</a></sub>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Linuxtriii&theme=onedark&no-frame=false&no-bg=false&margin-w=4)
+<!-- gitskins:architecture -->
+### How [Neurocam-ai](https://github.com/Linuxtriii/Neurocam-ai) works
 
+NEUROCRAM // AI is a FastAPI study assistant: students upload PDF notes, syllabi and past papers, the backend extracts text (pypdf/PyMuPDF with Gemini Vision OCR fallback), chunks and embeds it into a FAISS index, and G…
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Linuxtriii&limit=5&theme=calm&combine_all_yearly_contributions=true)
+<a href="https://github.com/Linuxtriii/Neurocam-ai"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/repo-diagram/image?owner=Linuxtriii&amp;repo=Neurocam-ai&amp;theme=dark&amp;v=1797833879096">
+  <img alt="Architecture diagram of Linuxtriii/Neurocam-ai" src="https://www.gitskins.com/api/repo-diagram/image?owner=Linuxtriii&amp;repo=Neurocam-ai&amp;theme=light&amp;v=1797833879096">
+</picture></a>
 
----
-[![](https://visitcount.itsvg.in/api?id=Linuxtriii&icon=9&color=5)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<sub>Drawn from the code by <a href="https://www.gitskins.com">GitSkins</a></sub>
+<!-- /gitskins:architecture -->
